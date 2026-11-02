@@ -170,7 +170,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-16 11:00:00.000000",
+ "modified": "2026-11-02 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Helpdesk",
  "name": "HD View",
@@ -250,6 +250,46 @@
    "role": "HD Customer Manager",
    "share": 1,
    "write": 1
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "ICFF Admin"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "ICFF Staff"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "Membership Manager"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "Event Manager"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "Designation Admin"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "CPD Manager"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "Evaluator"
+  },
+  {
+   "if_owner": 1,
+   "read": 1,
+   "role": "Lead Evaluator"
   }
  ],
  "row_format": "Dynamic",
